@@ -1,0 +1,7 @@
+= asciidoctor-maven-plugin issue repdocuer
+
+
+To reproduce the issue like this:
+
+
+
